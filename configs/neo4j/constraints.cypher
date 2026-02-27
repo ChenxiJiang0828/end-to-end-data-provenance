@@ -1,0 +1,2 @@
+﻿CREATE CONSTRAINT node_id_unique IF NOT EXISTS
+FOR (n) REQUIRE n.id IS UNIQUE;

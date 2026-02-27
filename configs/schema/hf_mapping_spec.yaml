@@ -1,0 +1,21 @@
+﻿# HF templates mapping spec (stub)
+# Define how HF Model Card / Dataset Card sections map to:
+# - Nodes (Model, ModelVersion, Dataset, DatasetVersion, Activity, Agent, Claim, CardDoc, CardSection)
+# - Edges (USED, GENERATED, ASSOCIATED_WITH, DOCUMENTED_IN, ABOUT, CONSTRAINS, etc.)
+model_card:
+  sections:
+    - Summary
+    - Model Details
+    - Uses
+    - Bias, Risks, and Limitations
+    - Recommendations
+    - Training Details
+    - Evaluation
+dataset_card:
+  sections:
+    - Dataset Details
+    - Uses
+    - Dataset Creation
+    - Personal and Sensitive Information
+    - Bias, Risks, and Limitations
+    - Recommendations

@@ -1,0 +1,11 @@
+﻿{
+  "schema_version": "0.1",
+  "type": "object",
+  "properties": {
+    "graph_id": {"type": "string"},
+    "nodes": {"type": "array"},
+    "edges": {"type": "array"}
+  },
+  "required": [ "graph_id", "nodes", "edges" ]
+}
+

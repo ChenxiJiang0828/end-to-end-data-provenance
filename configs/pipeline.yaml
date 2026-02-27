@@ -1,0 +1,10 @@
+﻿inputs:
+  model_card: data/cards/model_cards/kronos_model_card.md
+  dataset_card: data/cards/dataset_cards/dataset_card_template.md
+outputs:
+  middle_json: outputs/middle_json/kronos_min_e2e_kg.json
+  html_graph: outputs/graphs/kronos_kg.html
+neo4j:
+  uri: 
+  user: 
+  password: 
